@@ -1,6 +1,6 @@
 Css
 =============
-http://ko.learnlayout.com/               -CSS 기초 실습예제 <br>
+http://ko.learnlayout.com/               -CSS 기초 실습예제 
 
 http://vivify.mkcreative.cz/             -CSS 연속이펙트
 
@@ -10,7 +10,7 @@ http://vivify.mkcreative.cz/             -CSS 연속이펙트
 논문
 =============
 에너지 효율적 무선 센서 네트워크를 위한 Strike and Bargaining 라우팅 기법
-http://www.kics.or.kr/Home/UserContents/20130329/130329_161954493.pdf
+http://www.kics.or.kr/Home/UserContents/20130329/130329_161954493.pdf <br>
 무선 센서 네트워크에서의 에너지 인지 라우팅 프로토콜
 https://mmlab.snu.ac.kr/publications/docs/sensor_kics_yongsub.pdf
 
