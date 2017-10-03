@@ -1,6 +1,6 @@
 프론트엔드(FrontEND)
 =============
-ABOUT
+INFO.
 -------------
 >30 useful tools and libraries for saving your time as a web developer <br>
 https://www.codementor.io/wapjude/30-useful-tools-and-libraries-for-saving-your-time-as-a-web-developer-bvvndpv3u
@@ -10,8 +10,10 @@ Css
 http://ko.learnlayout.com/               -CSS 기초 실습예제 <br>
 http://vivify.mkcreative.cz/             -CSS 연속이펙트    <br>
 
-
-
+DeepLearning
+=============
+>A friendly introduction to Convolutional Neural Networks and Image Recognition
+https://www.youtube.com/watch?v=2-Ol7ZB0MmU&t=427s
 
 논문
 =============
