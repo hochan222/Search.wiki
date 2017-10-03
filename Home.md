@@ -12,8 +12,8 @@ http://vivify.mkcreative.cz/             -CSS 연속이펙트    <br>
 
 HTML
 -------------
->HTML 기본구성
-codementor.io
+>HTML 기본구성 <br>
+http://www.homejjang.com/03/html_structure.php
 
 HTML5
 -------------
