@@ -16,6 +16,11 @@ https://codepen.io/rohan10/pen/qRqmjd
 https://joshua1988.github.io/web-development/translation/change-the-way-you-learn-to-code/
 >>https://joshua1988.github.io/
 
+WordPress(워드프레스)
+-------------
+>[WordPress] 워드프레스 홈페이지의 장점과 단점<br>
+http://blog.helloweb.co.kr/the-pros-and-the-cons-of-the-wordpress-homepage/
+
 Css
 -------------
 http://ko.learnlayout.com/               -CSS 기초 실습예제 <br>
