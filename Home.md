@@ -80,6 +80,8 @@ https://brunch.co.kr/@imagineer/215?refer=%EA%B0%9C%EB%B0%9C%EC%9E%90%EC%8A%A4%E
 
 Requires
 =============
+>Naver <br>
+
 역할
 NAVER LABS의 서비스들을 지원하기 위한 인터넷 서비스 플랫폼 개발<br>
 IoT 서비스 플랫폼 개발을 위한 메시징, 데이터 수집, 데이터 분석 시스템 개발<br>
@@ -98,6 +100,9 @@ AWS기반 서비스 개발 경험<br>
 애플리케이션 및 운영체제에 대한 배포 자동화, 모니터링 등 DevOps 활동<br>
 IoT와 인터넷 서비스에 대한 이해<br>
 
+>BETWEEN <br>
+>>http://engineering.vcnc.co.kr/jobs/
+>>http://engineering.vcnc.co.kr/2013/04/between-system-architecture/
 
 MarkDown 문법 예제
 =============
