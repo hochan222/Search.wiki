@@ -17,6 +17,9 @@ HTML5
 
 Javascript
 -------------
+>간단히 훑어보는 자바스크립트 기본기 다지기
+https://joshua1988.github.io/web-development/javascript/javascript-basic-summary/
+
 DeepLearning
 =============
 >A friendly introduction to Convolutional Neural Networks and Image Recognition
