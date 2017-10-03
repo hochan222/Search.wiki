@@ -15,8 +15,8 @@ http://www.kics.or.kr/Home/UserContents/20130329/130329_161954493.pdf
 https://mmlab.snu.ac.kr/publications/docs/sensor_kics_yongsub.pdf
 
 
-<News>
-
+News
+=============
 -에너지 최적화 -
 
 [4차산업 생생현장]④ 인공지능으로 에너지 70% 절약...KT 에너지관제센터를 가다
@@ -26,8 +26,8 @@ http://blogs.nvidia.co.kr/2017/07/10/ai-energy-conservation/
 40년된 건물 센서 10만개 달아 에너지 사용 50% 줄여
 http://biz.chosun.com/site/data/html_dir/2014/05/22/2014052203317.html
 
-<knowledge>
-
+knowledge
+=============
 -markdown 사용법- 
 https://gist.github.com/ihoneymon/652be052a0727ad59601
 -도메인 웹싸이트 구축-
@@ -35,8 +35,8 @@ https://medium.com/highmaru/nuxt-js-%EA%B3%B5%EC%A7%9C%EB%A1%9C-%EB%8F%84%EB%A9%
 -개발자 이력서 작성 -
 https://brunch.co.kr/@imagineer/215?refer=%EA%B0%9C%EB%B0%9C%EC%9E%90%EC%8A%A4%EB%9F%BD%EB%8B%A4
 
-<Requires>
-
+Requires
+=============
 역할
 NAVER LABS의 서비스들을 지원하기 위한 인터넷 서비스 플랫폼 개발
 IoT 서비스 플랫폼 개발을 위한 메시징, 데이터 수집, 데이터 분석 시스템 개발
