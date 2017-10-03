@@ -121,3 +121,16 @@ end code block.
 
 Link: [Google][googlelink]
 [googlelink]: https://google.com "Go google"
+
+<http://example.com/>
+<address@example.com>
+
+
+예제7
+-------------
+*single asterisks*
+_single underscores_
+**double asterisks**
+__double underscores__
+++underline++
+~~cancelline~~
