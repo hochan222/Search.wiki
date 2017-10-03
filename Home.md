@@ -94,3 +94,10 @@ MarkDown 문법 예제
 - 빨강
 - 녹색
 - 파랑
+
+예제4
+-------------
+This is a normal paragraph:
+
+    This is a code block.
+end code block.
