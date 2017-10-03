@@ -73,4 +73,24 @@ MarkDown 문법 예제
 >> This is a second blockqute.
 >>> This is a third blockqute.
 
-code
+1. 첫번째
+2. 두번째
+3. 세번째
+
+1. 첫번째
+3. 세번째
+2. 두번째
+
+예제3
+-------------
+* 빨강
+  * 녹색
+    * 파랑
+
++ 빨강
+  + 녹색
+    + 파랑
+
+- 빨강
+- 녹색
+- 파랑
