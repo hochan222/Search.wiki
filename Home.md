@@ -32,6 +32,10 @@ Javascript
 >간단히 훑어보는 자바스크립트 기본기 다지기<br>
 https://joshua1988.github.io/web-development/javascript/javascript-basic-summary/
 
+PHP
+-------------
+>PHP에 대해서 배워봅시다
+http://donghoon.me/122
 DeepLearning
 =============
 >A friendly introduction to Convolutional Neural Networks and Image Recognition
