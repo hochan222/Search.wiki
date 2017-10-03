@@ -12,48 +12,48 @@ http://vivify.mkcreative.cz/             -CSS 연속이펙트
 에너지 효율적 무선 센서 네트워크를 위한 Strike and Bargaining 라우팅 기법
 http://www.kics.or.kr/Home/UserContents/20130329/130329_161954493.pdf <br>
 무선 센서 네트워크에서의 에너지 인지 라우팅 프로토콜
-https://mmlab.snu.ac.kr/publications/docs/sensor_kics_yongsub.pdf
+https://mmlab.snu.ac.kr/publications/docs/sensor_kics_yongsub.pdf  <br>
 
 
 News
 =============
 -에너지 최적화 -
 
-[4차산업 생생현장]④ 인공지능으로 에너지 70% 절약...KT 에너지관제센터를 가다
-http://biz.chosun.com/site/data/html_dir/2017/01/05/2017010500355.html
-500달러 전기세 청구서에서 시작된 AI 스타트업의 에너지 절약 솔루션 개발 이야기
-http://blogs.nvidia.co.kr/2017/07/10/ai-energy-conservation/
-40년된 건물 센서 10만개 달아 에너지 사용 50% 줄여
-http://biz.chosun.com/site/data/html_dir/2014/05/22/2014052203317.html
+[4차산업 생생현장]④ 인공지능으로 에너지 70% 절약...KT 에너지관제센터를 가다  <br>
+http://biz.chosun.com/site/data/html_dir/2017/01/05/2017010500355.html  <br>
+500달러 전기세 청구서에서 시작된 AI 스타트업의 에너지 절약 솔루션 개발 이야기<br>
+http://blogs.nvidia.co.kr/2017/07/10/ai-energy-conservation/<br>
+40년된 건물 센서 10만개 달아 에너지 사용 50% 줄여<br>
+http://biz.chosun.com/site/data/html_dir/2014/05/22/2014052203317.html<br>
 
 knowledge
 =============
--markdown 사용법- 
-https://gist.github.com/ihoneymon/652be052a0727ad59601
--도메인 웹싸이트 구축-
-https://medium.com/highmaru/nuxt-js-%EA%B3%B5%EC%A7%9C%EB%A1%9C-%EB%8F%84%EB%A9%94%EC%9D%B8%EA%B3%BC-%EC%9B%B9%EC%82%AC%EC%9D%B4%ED%8A%B8-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0-c4491f8bd5c8
--개발자 이력서 작성 -
-https://brunch.co.kr/@imagineer/215?refer=%EA%B0%9C%EB%B0%9C%EC%9E%90%EC%8A%A4%EB%9F%BD%EB%8B%A4
+-markdown 사용법- <br>
+https://gist.github.com/ihoneymon/652be052a0727ad59601<br>
+-도메인 웹싸이트 구축-<br>
+https://medium.com/highmaru/nuxt-js-%EA%B3%B5%EC%A7%9C%EB%A1%9C-%EB%8F%84%EB%A9%94%EC%9D%B8%EA%B3%BC-%EC%9B%B9%EC%82%AC%EC%9D%B4%ED%8A%B8-%EA%B5%AC%EC%B6%95%ED%95%98%EA%B8%B0-c4491f8bd5c8<br>
+-개발자 이력서 작성 -<br>
+https://brunch.co.kr/@imagineer/215?refer=%EA%B0%9C%EB%B0%9C%EC%9E%90%EC%8A%A4%EB%9F%BD%EB%8B%A4<br>
 
 Requires
 =============
 역할
-NAVER LABS의 서비스들을 지원하기 위한 인터넷 서비스 플랫폼 개발
-IoT 서비스 플랫폼 개발을 위한 메시징, 데이터 수집, 데이터 분석 시스템 개발
-필요역량
+NAVER LABS의 서비스들을 지원하기 위한 인터넷 서비스 플랫폼 개발<br>
+IoT 서비스 플랫폼 개발을 위한 메시징, 데이터 수집, 데이터 분석 시스템 개발<br>
+필요역량<br>
 
-하나 이상의 서버 사이드 언어 숙지: Java, GoLang, C/C++, Python, Node.js
-리눅스 운영체제, 네트워크에 대한 이해
-인터넷 기반 서비스를 위한 백엔드 서버 소프트웨어 개발
-분산 시스템을 위한 소프트웨어 개발 혹은 분산 시스템 소프트웨어를 이용한 분산 시스템 구축에 대한 이해
-하나 이상의 RDBMS 소프트웨어, 하나 이상의 NoSQL 데이터베이스의 사용 및 이를 이용한 서버 소프트웨어 개발
-HTTP, DNS, WebSocket, oAuth, Proxy 등 네트워크 프로토콜 및 기술에 대한 폭넓은 이해
-우대사항
+하나 이상의 서버 사이드 언어 숙지: Java, GoLang, C/C++, Python, Node.js<br>
+리눅스 운영체제, 네트워크에 대한 이해<br>
+인터넷 기반 서비스를 위한 백엔드 서버 소프트웨어 개발<br>
+분산 시스템을 위한 소프트웨어 개발 혹은 분산 시스템 소프트웨어를 이용한 분산 시스템 구축에 대한 이해<br>
+하나 이상의 RDBMS 소프트웨어, 하나 이상의 NoSQL 데이터베이스의 사용 및 이를 이용한 서버 소프트웨어 개발<br>
+HTTP, DNS, WebSocket, oAuth, Proxy 등 네트워크 프로토콜 및 기술에 대한 폭넓은 이해<br>
+우대사항<br>
 
-메시징 서비스 개발 경험
-AWS기반 서비스 개발 경험
-애플리케이션 및 운영체제에 대한 배포 자동화, 모니터링 등 DevOps 활동
-IoT와 인터넷 서비스에 대한 이해
+메시징 서비스 개발 경험<br>
+AWS기반 서비스 개발 경험<br>
+애플리케이션 및 운영체제에 대한 배포 자동화, 모니터링 등 DevOps 활동<br>
+IoT와 인터넷 서비스에 대한 이해<br>
 
 
 MarkDown 문법 예제
