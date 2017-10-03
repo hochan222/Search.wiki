@@ -1,4 +1,4 @@
-진행상태 ant  spark  back hadoop 
+진행상태 ant  spark  back https://www.slideshare.net/hyunseokmin/applying-deep-learning-to-medical-data?from_m_app=android
 ---------------------------------------------------------------------
 
 
