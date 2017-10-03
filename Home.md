@@ -58,6 +58,11 @@ Spark
 >Spark & Zeppelin을 활용한 머신러닝 실전 적용기 <br>
 https://www.slideshare.net/JunKim22/spark-zeppelin
 
+Hadoop
+-------------
+>종합설계ex1.
+https://www.youtube.com/watch?v=yrlf7y7CVU0
+
 DeepLearning
 =============
 >A friendly introduction to Convolutional Neural Networks and Image Recognition
