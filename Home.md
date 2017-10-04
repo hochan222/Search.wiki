@@ -95,6 +95,7 @@ https://becominghuman.ai/cheat-sheets-for-ai-neural-networks-machine-learning-de
 
 >딥러닝 기반 의료 데이터 분석(상중하.)<br>
 http://www.yoonsupchoi.com/2017/05/07/ai-medicine-1/
+>>의학 ex - https://www.nature.com/articles/s41598-017-05848-2
 
 >A friendly introduction to Convolutional Neural Networks and Image Recognition
 https://www.youtube.com/watch?v=2-Ol7ZB0MmU&t=427s
@@ -110,11 +111,17 @@ http://hugrypiggykim.com/2017/08/24/%EB%94%A5%EB%9F%AC%EB%8B%9D-%EA%B5%90%EC%9C%
 >Concepts of Advanced Deep Learning Architectures -AlexNet,VGG Net,GoogleNet,ResNet,ResNeXt <br>
 https://www.techleer.com/articles/259-concepts-of-advanced-deep-learning-architectures/ <br>
 
->수학 수식 요약 <br>
-http://www.deeplearningbook.org/contents/notation.html <br>
+>MATH <br>
+>>수식 요약 - http://www.deeplearningbook.org/contents/notation.html <br>
+Deeplearning 에 대한 수학 강의 - http://hamait.tistory.com/533
 
->강화학습 쿠키런<br>
-https://www.slideshare.net/carpedm20/naver-2017 <br>
+>Backpropagation <br>
+>>A Step by Step Backpropagation Example - https://mattmazur.com/2015/03/17/a-step-by-step-backpropagation-example/
+
+>강화학습<br>
+>>쿠키런 - https://www.slideshare.net/carpedm20/naver-2017 <br>
+하루에 익히는 강화학습 - http://blog.naver.com/kwonpub/221053744841 <br>
+동영상 - https://www.youtube.com/watch?v=dZ4vw6v3LcA&list=PLlMkM4tgfjnKsCWav-Z2F-MMFRx-2gMGG&index=1
 
 >MNISTt 시각화 - 차원감소 <br>
 https://brunch.co.kr/@chris-song/37
@@ -126,6 +133,16 @@ http://cs231n.stanford.edu/slides/2017/
 >MILA slide <br>
 https://mila.quebec/en/cours/deep-learning-summer-school-2017/slides/
 
+>KAKAO <br>
+https://brunch.co.kr/@kakao-it/73
+
+>Tensorflow <br>
+>> 동영상 - https://www.youtube.com/watch?v=vq2nnJ4g6N0<br>
+
+>모두를 위한 머신러닝과 딥러닝의 강의 <br>
+http://hunkim.github.io/ml/
+>>http://docs.likejazz.com/deep-learning-for-nlp/
+
 논문
 =============
 에너지 효율적 무선 센서 네트워크를 위한 Strike and Bargaining 라우팅 기법
@@ -136,6 +153,9 @@ https://mmlab.snu.ac.kr/publications/docs/sensor_kics_yongsub.pdf  <br>
 >DeepLearning<br>
 >>DANCE DANCE CONVOLUTION - https://openreview.net/pdf?id=HyzsgBEtg<br>
 >>Learning Deconvolution Network for Semantic Segmentation - https://arxiv.org/pdf/1505.04366.pdf
+
+>심화 <br>
+http://suma_maple.blog.me/221064089784
 
 News
 =============
@@ -195,6 +215,9 @@ MATH
 =============
 >statistics <br>
 http://statistics.zone/
+
+>Sketching with Math and Quasi Physics <br>
+https://kynd.github.io/p5sketches/
 
 MarkDown 문법 예제
 =============
