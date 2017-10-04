@@ -1,6 +1,10 @@
 http://ice.hufs.ac.kr/w/index.php/%EA%B5%90%EC%88%98
 ---------------------------------------------------------------------
 
+GitHub
+=============
+>사용법 - https://github.com/tadkim/infra/wiki/GitHub-::-%EA%B9%83%ED%97%88%EB%B8%8C-%EC%82%AC%EC%9A%A9%EB%B2%95-1
+
 프론트엔드(FrontEND)
 =============
 INFO.
