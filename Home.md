@@ -86,6 +86,7 @@ https://www.youtube.com/watch?v=2-Ol7ZB0MmU&t=427s
 >전체적인 설명-Yongho Ha <br>
 https://www.slideshare.net/yongho/ss-79607172
 >>전체적인 설계과정 - http://ljs93kr.tistory.com/80
+
 >인터넷에 많은 Machine Learning, Deep Learning 자료들이 존재하지만, SungKim 교수님의 모두의 딥러닝 강의를 듣고나면 그 다음 중급 단계가 없이 바로 고수들의 논문을 중심으로한 너무 어려운 이야기들만 난무하다보니 단계적으로 학습을 이어가기가 어려운 경우들이 있다고 생각합니다.  그래서 Tensorflow 기초부터 이미지, 정형, 자연어 데이터 그리고 ChatBot 을 통한 실무 적용까지 조금더 접근할 수 있는 중급 교육을 기획하여 SK Planet 에서 8월 3주간 교육을 진행하였으며 그 교육 자료와 소스코드를 여러분들에게 공유합니다. <br>
 http://hugrypiggykim.com/2017/08/24/%EB%94%A5%EB%9F%AC%EB%8B%9D-%EA%B5%90%EC%9C%A1-%EC%9E%90%EB%A3%8C-deep-learning-lecture/
 >Concepts of Advanced Deep Learning Architectures -AlexNet,VGG Net,GoogleNet,ResNet,ResNeXt <br>
