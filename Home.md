@@ -87,11 +87,18 @@ https://www.youtube.com/watch?v=yrlf7y7CVU0
 
 DeepLearning
 =============
+>유용한 싸이트 모음<br>
+http://new-learn.kr/neurowiki/index.php?title=%EC%9C%A0%EC%9A%A9%ED%95%9C_%EC%82%AC%EC%9D%B4%ED%8A%B8_%EB%AA%A9%EB%A1%9D&mobileaction=toggle_view_mobile 
+>Neural Networks graph <br>
+https://becominghuman.ai/cheat-sheets-for-ai-neural-networks-machine-learning-deep-learning-big-data-678c51b4b463
+>딥러닝 기반 의료 데이터 분석(상중하.)<br>
+http://www.yoonsupchoi.com/2017/05/07/ai-medicine-1/
 >A friendly introduction to Convolutional Neural Networks and Image Recognition
 https://www.youtube.com/watch?v=2-Ol7ZB0MmU&t=427s
 >전체적인 설명-Yongho Ha <br>
 https://www.slideshare.net/yongho/ss-79607172
->>전체적인 설계과정 - http://ljs93kr.tistory.com/80
+>>전체적인 설계과정 - http://ljs93kr.tistory.com/80<br>
+Tensorflow for Deep Learning(SK Planet) - https://www.slideshare.net/taeyounglee1447/tensorflow-for-deep-learning
 
 >인터넷에 많은 Machine Learning, Deep Learning 자료들이 존재하지만, SungKim 교수님의 모두의 딥러닝 강의를 듣고나면 그 다음 중급 단계가 없이 바로 고수들의 논문을 중심으로한 너무 어려운 이야기들만 난무하다보니 단계적으로 학습을 이어가기가 어려운 경우들이 있다고 생각합니다.  그래서 Tensorflow 기초부터 이미지, 정형, 자연어 데이터 그리고 ChatBot 을 통한 실무 적용까지 조금더 접근할 수 있는 중급 교육을 기획하여 SK Planet 에서 8월 3주간 교육을 진행하였으며 그 교육 자료와 소스코드를 여러분들에게 공유합니다. <br>
 http://hugrypiggykim.com/2017/08/24/%EB%94%A5%EB%9F%AC%EB%8B%9D-%EA%B5%90%EC%9C%A1-%EC%9E%90%EB%A3%8C-deep-learning-lecture/
@@ -104,7 +111,13 @@ http://www.deeplearningbook.org/contents/notation.html <br>
 
 >강화학습 쿠키런<br>
 https://www.slideshare.net/carpedm20/naver-2017 <br>
-
+>MNISTt 시각화 - 차원감소 <br>
+https://brunch.co.kr/@chris-song/37
+>cs231n ppt<br>
+http://cs231n.stanford.edu/slides/2017/
+>> github 설명 - http://cs231n.github.io/convolutional-networks/#pool
+>MILA slide <br>
+https://mila.quebec/en/cours/deep-learning-summer-school-2017/slides/
 논문
 =============
 에너지 효율적 무선 센서 네트워크를 위한 Strike and Bargaining 라우팅 기법
@@ -112,6 +125,9 @@ http://www.kics.or.kr/Home/UserContents/20130329/130329_161954493.pdf <br>
 무선 센서 네트워크에서의 에너지 인지 라우팅 프로토콜
 https://mmlab.snu.ac.kr/publications/docs/sensor_kics_yongsub.pdf  <br>
 
+>DeepLearning<br>
+>>DANCE DANCE CONVOLUTION - https://openreview.net/pdf?id=HyzsgBEtg<br>
+>>Learning Deconvolution Network for Semantic Segmentation - https://arxiv.org/pdf/1505.04366.pdf
 
 News
 =============
@@ -125,6 +141,8 @@ http://blogs.nvidia.co.kr/2017/07/10/ai-energy-conservation/<br>
 http://biz.chosun.com/site/data/html_dir/2014/05/22/2014052203317.html<br>
 
 -IT-
+>IBM과 도코모, 1 차 산업에 AI를 활용한 새로운 IoT 솔루션 제공<br>
+http://m.seminartoday.net/news/articleView.html?idxno=10340<br>
 >정부, 빅데이터산업 활성화…AI 등 2021년까지 112개 분야 개방<br>
 http://m.news.naver.com/read.nhn?mode=LSD&sid1=001&oid=003&aid=0008149206
 
