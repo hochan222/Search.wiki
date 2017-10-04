@@ -29,7 +29,8 @@ http://ko.wix.com/mystunningwebsitesko/ko900r_wp?experiment_id=cake_29671383%5E1
 http://money2015.tistory.com/575
 
 >괜찮은 싸이트
->>http://wpcoop.kr/
+>>http://wpcoop.kr/<br>
+http://hufstory.co.kr/
 
 Css
 -------------
@@ -104,6 +105,10 @@ http://biz.chosun.com/site/data/html_dir/2017/01/05/2017010500355.html  <br>
 http://blogs.nvidia.co.kr/2017/07/10/ai-energy-conservation/<br>
 40년된 건물 센서 10만개 달아 에너지 사용 50% 줄여<br>
 http://biz.chosun.com/site/data/html_dir/2014/05/22/2014052203317.html<br>
+
+-IT-
+>정부, 빅데이터산업 활성화…AI 등 2021년까지 112개 분야 개방<br>
+http://m.news.naver.com/read.nhn?mode=LSD&sid1=001&oid=003&aid=0008149206
 
 knowledge
 =============
