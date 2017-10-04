@@ -3,8 +3,8 @@ http://ice.hufs.ac.kr/w/index.php/%EA%B5%90%EC%88%98
 
 GitHub
 =============
->사용법 - https://github.com/tadkim/infra/wiki/GitHub-::-%EA%B9%83%ED%97%88%EB%B8%8C-%EC%82%AC%EC%9A%A9%EB%B2%95-1
-
+>사용법 - https://github.com/tadkim/infra/wiki/GitHub-::-%EA%B9%83%ED%97%88%EB%B8%8C-%EC%82%AC%EC%9A%A9%EB%B2%95-1 <br>
+pull request - https://medium.com/axisj/github-fork-%EC%97%90%EC%84%9C-pull-request-%EA%B9%8C%EC%A7%80-%EA%B7%B8%EB%A6%AC%EA%B3%A0-merge-a22bdd097283
 프론트엔드(FrontEND)
 =============
 INFO.
