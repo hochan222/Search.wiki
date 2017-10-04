@@ -66,6 +66,12 @@ React
 >React 적용 가이드 - 네이버 메일 모바일 웹 적용기 <br>
 http://d2.naver.com/helloworld/4966453
 
+
+Django
+-------------
+##장고 버려 - 이유 정적임 동적인이미지 생성불가 <br>
+https://tutorial.djangogirls.org/ko/
+
 DataBase
 =============
 
