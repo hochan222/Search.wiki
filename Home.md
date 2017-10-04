@@ -69,7 +69,7 @@ http://d2.naver.com/helloworld/4966453
 
 Django
 -------------
-## 장고 버려 - 이유 정적임 동적인이미지 생성불가 <br>
+# 장고 버려 - 이유 정적임 동적인이미지 생성불가 <br>
 https://tutorial.djangogirls.org/ko/
 
 DataBase
