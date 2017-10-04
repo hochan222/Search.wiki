@@ -20,6 +20,10 @@ WordPress(워드프레스)
 -------------
 >[WordPress] 워드프레스 홈페이지의 장점과 단점<br>
 http://blog.helloweb.co.kr/the-pros-and-the-cons-of-the-wordpress-homepage/
+>어떻게 워드프레스를 시작할 것인가?<br>
+https://www.thewordcracker.com/basic/how-to-start-wordpress/
+>wix.com 아직도 워드프레스에 갇혀 계신가요? 이제, 홈페이지와 블로그 제작을 자유롭게.<br>
+http://ko.wix.com/mystunningwebsitesko/ko900r_wp?experiment_id=cake_29671383%5E11&utm_campaign=af_50%40www.thewordcracker.com&utm_medium=paid_referral&utm_source=affiliate
 
 Css
 -------------
@@ -72,6 +76,8 @@ DeepLearning
 =============
 >A friendly introduction to Convolutional Neural Networks and Image Recognition
 https://www.youtube.com/watch?v=2-Ol7ZB0MmU&t=427s
+>전체적인 설명-Yongho Ha <br>
+https://www.slideshare.net/yongho/ss-79607172
 
 논문
 =============
