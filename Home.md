@@ -85,6 +85,7 @@ https://www.youtube.com/watch?v=2-Ol7ZB0MmU&t=427s
 >전체적인 설명-Yongho Ha <br>
 https://www.slideshare.net/yongho/ss-79607172
 >>전체적인 설계과정 - http://ljs93kr.tistory.com/80
+
 논문
 =============
 에너지 효율적 무선 센서 네트워크를 위한 Strike and Bargaining 라우팅 기법
