@@ -1,6 +1,5 @@
-진행상태 ant  spark  back https://www.slideshare.net/hyunseokmin/applying-deep-learning-to-medical-data?from_m_app=android
----------------------------------------------------------------------
 http://ice.hufs.ac.kr/w/index.php/%EA%B5%90%EC%88%98
+---------------------------------------------------------------------
 
 프론트엔드(FrontEND)
 =============
