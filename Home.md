@@ -89,12 +89,16 @@ DeepLearning
 =============
 >유용한 싸이트 모음<br>
 http://new-learn.kr/neurowiki/index.php?title=%EC%9C%A0%EC%9A%A9%ED%95%9C_%EC%82%AC%EC%9D%B4%ED%8A%B8_%EB%AA%A9%EB%A1%9D&mobileaction=toggle_view_mobile 
+
 >Neural Networks graph <br>
 https://becominghuman.ai/cheat-sheets-for-ai-neural-networks-machine-learning-deep-learning-big-data-678c51b4b463
+
 >딥러닝 기반 의료 데이터 분석(상중하.)<br>
 http://www.yoonsupchoi.com/2017/05/07/ai-medicine-1/
+
 >A friendly introduction to Convolutional Neural Networks and Image Recognition
 https://www.youtube.com/watch?v=2-Ol7ZB0MmU&t=427s
+
 >전체적인 설명-Yongho Ha <br>
 https://www.slideshare.net/yongho/ss-79607172
 >>전체적인 설계과정 - http://ljs93kr.tistory.com/80<br>
@@ -111,13 +115,17 @@ http://www.deeplearningbook.org/contents/notation.html <br>
 
 >강화학습 쿠키런<br>
 https://www.slideshare.net/carpedm20/naver-2017 <br>
+
 >MNISTt 시각화 - 차원감소 <br>
 https://brunch.co.kr/@chris-song/37
+
 >cs231n ppt<br>
 http://cs231n.stanford.edu/slides/2017/
 >> github 설명 - http://cs231n.github.io/convolutional-networks/#pool
+
 >MILA slide <br>
 https://mila.quebec/en/cours/deep-learning-summer-school-2017/slides/
+
 논문
 =============
 에너지 효율적 무선 센서 네트워크를 위한 Strike and Bargaining 라우팅 기법
