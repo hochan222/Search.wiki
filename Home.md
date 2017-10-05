@@ -11,7 +11,8 @@ http://guruble.com/%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4-%ED%94%84%EB%A1%9C%EC%A0
 
 >GitHub의 Pages를 이용하여 개인 사이트 구축하기기 <br>
 http://blog.saltfactory.net/create-personal-web-site-using-with-github-pages/ <br>
-블로그 - http://dogfeet.github.io/articles/2012/github-pages.html
+블로그 - http://dogfeet.github.io/articles/2012/github-pages.html <br>
+https://github.com/gjchoi/gjchoi.github.io/blob/master/_posts/2016-02-18-Github-page%EB%A1%9C-%EB%B8%94%EB%A1%9C%EA%B7%B8-%EB%A7%8C%EB%93%A4%EA%B8%B0.md
 
 프론트엔드(FrontEND)
 =============
