@@ -10,7 +10,8 @@ pull request - https://medium.com/axisj/github-fork-%EC%97%90%EC%84%9C-pull-requ
 http://guruble.com/%EC%98%A4%ED%94%88%EC%86%8C%EC%8A%A4-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%9D%98-%EC%BB%A8%ED%8A%B8%EB%A6%AC%EB%B7%B0%ED%84%B0%EB%8A%94-%EC%96%B4%EB%96%BB%EA%B2%8C-%EB%90%98%EB%8A%94-%EA%B2%83/
 
 >GitHub의 Pages를 이용하여 개인 사이트 구축하기기 <br>
-http://blog.saltfactory.net/create-personal-web-site-using-with-github-pages/
+http://blog.saltfactory.net/create-personal-web-site-using-with-github-pages/ <br>
+블로그 - http://dogfeet.github.io/articles/2012/github-pages.html
 
 프론트엔드(FrontEND)
 =============
