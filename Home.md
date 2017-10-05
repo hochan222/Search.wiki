@@ -18,6 +18,9 @@ https://github.com/gjchoi/gjchoi.github.io/blob/master/_posts/2016-02-18-Github-
 =============
 INFO.
 -------------
+>모음 <br>
+https://ilmol.com/2015/01/Jekyll,Git%20%EC%9D%84%20%EB%AA%B0%EB%9D%BC%EB%8F%84%20%EB%AC%B4%EB%A3%8C%20Github%20Pages%20%EC%A6%90%EA%B8%B0%EA%B8%B0.html
+
 >30 useful tools and libraries for saving your time as a web developer <br>
 https://www.codementor.io/wapjude/30-useful-tools-and-libraries-for-saving-your-time-as-a-web-developer-bvvndpv3u<br>
 
