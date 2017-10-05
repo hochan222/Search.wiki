@@ -98,6 +98,9 @@ https://www.youtube.com/watch?v=yrlf7y7CVU0
 
 DeepLearning
 =============
+
+https://fleuret.org/dlc/
+
 >유용한 싸이트 모음<br>
 http://new-learn.kr/neurowiki/index.php?title=%EC%9C%A0%EC%9A%A9%ED%95%9C_%EC%82%AC%EC%9D%B4%ED%8A%B8_%EB%AA%A9%EB%A1%9D&mobileaction=toggle_view_mobile 
 
