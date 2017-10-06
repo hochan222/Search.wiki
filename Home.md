@@ -1,5 +1,8 @@
 http://ice.hufs.ac.kr/w/index.php/%EA%B5%90%EC%88%98
 ---------------------------------------------------------------------
+> Disable Publish button in Repository Settings if no commits for a new repo #2086  
+https://github.com/desktop/desktop/issues/2086
+
 >c무료 컴파일러  
 https://ideone.com/sf5e0B
 
